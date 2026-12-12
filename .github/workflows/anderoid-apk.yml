@@ -29,7 +29,7 @@ jobs:
             printf '%s' "$KEYSTORE" | base64 --decode > "$HOME/.android/debug.keystore"
           fi
       - name: Build APK
-        run: chmod +x gradlew && ./gradlew :app:assembleDebug --stacktrace
+        run: chmod +x gradlew && ./gradlew :app:assembleDebug -Pjellyfin.version=0.20.2 --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: AnderoidCinema-debug
