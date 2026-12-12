@@ -55,8 +55,8 @@
   },
   {
     "id": "torrent",
-    "label": "Torrent Cinema",
+    "label": "Torrent Horror",
     "mark": "TOR",
-    "path": "plugin://plugin.video.elementum/"
+    "path": "plugin://plugin.video.themoviedb.helper/?info=discover&tmdb_type=movie&with_genres=27&with_id=True&sort_by=popularity.desc"
   }
 ]
