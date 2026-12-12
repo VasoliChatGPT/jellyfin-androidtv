@@ -1,0 +1,26 @@
+name: Anderoid Kodi Launchers
+on:
+  push:
+    branches: [anderoid-kodi-launchers]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Build and sign standalone launchers
+        run: |
+          python3 -m venv "$RUNNER_TEMP/anderoid-venv"
+          "$RUNNER_TEMP/anderoid-venv/bin/pip" install Pillow
+          "$RUNNER_TEMP/anderoid-venv/bin/python" kodi-launchers/build.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: Anderoid-Kodi-Launchers
+          path: kodi-launchers/dist/*.apk
+          if-no-files-found: error

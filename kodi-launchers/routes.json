@@ -1,0 +1,62 @@
+[
+  {
+    "id": "offline",
+    "label": "Offline Cinema",
+    "mark": "HV",
+    "path": "special://home/addons/skin.anderoid.cinema/extras/playlists/HorrorVault.xsp"
+  },
+  {
+    "id": "psychological",
+    "label": "Psychological Horror",
+    "mark": "PSY",
+    "path": "special://home/addons/skin.anderoid.cinema/extras/playlists/Anderoid-psychological.xsp"
+  },
+  {
+    "id": "supernatural",
+    "label": "Supernatural Horror",
+    "mark": "SPN",
+    "path": "special://home/addons/skin.anderoid.cinema/extras/playlists/Anderoid-supernatural.xsp"
+  },
+  {
+    "id": "scifi",
+    "label": "Sci-Fi Horror",
+    "mark": "SCI",
+    "path": "special://home/addons/skin.anderoid.cinema/extras/playlists/Anderoid-scifi.xsp"
+  },
+  {
+    "id": "slasher",
+    "label": "Slasher",
+    "mark": "SLS",
+    "path": "special://home/addons/skin.anderoid.cinema/extras/playlists/Anderoid-slasher.xsp"
+  },
+  {
+    "id": "zombie",
+    "label": "Zombie Apocalypse",
+    "mark": "ZOM",
+    "path": "special://home/addons/skin.anderoid.cinema/extras/playlists/Anderoid-zombie.xsp"
+  },
+  {
+    "id": "gothic",
+    "label": "Gothic Horror",
+    "mark": "GTH",
+    "path": "special://home/addons/skin.anderoid.cinema/extras/playlists/Anderoid-gothic.xsp"
+  },
+  {
+    "id": "classic",
+    "label": "Classic Horror",
+    "mark": "CLS",
+    "path": "special://home/addons/skin.anderoid.cinema/extras/playlists/Anderoid-classic.xsp"
+  },
+  {
+    "id": "series",
+    "label": "Horror Series",
+    "mark": "TV",
+    "path": "special://home/addons/skin.anderoid.cinema/extras/playlists/Anderoid-series.xsp"
+  },
+  {
+    "id": "torrent",
+    "label": "Torrent Cinema",
+    "mark": "TOR",
+    "path": "plugin://plugin.video.elementum/"
+  }
+]
