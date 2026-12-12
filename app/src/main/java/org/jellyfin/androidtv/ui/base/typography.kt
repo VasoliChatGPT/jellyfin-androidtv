@@ -3,6 +3,7 @@ package org.jellyfin.androidtv.ui.base
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.sp
@@ -11,6 +12,7 @@ object TypographyDefaults {
 	val Default: TextStyle = TextStyle.Default
 
 	val ListHeader: TextStyle = Default.copy(
+		fontFamily = FontFamily.Serif,
 		fontSize = 15.sp,
 		lineHeight = 20.sp,
 		fontWeight = FontWeight.W700,
