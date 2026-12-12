@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="logo_gradient_start">#AA5CC3</color>
-    <color name="logo_gradient_stop">#00A4DC</color>
-    <color name="logo_background">#000B25</color>
-    <color name="logo_text">#FFFFFF</color>
+    <color name="logo_gradient_start">#8A1725</color>
+    <color name="logo_gradient_stop">#D84B4F</color>
+    <color name="logo_background">#10090C</color>
+    <color name="logo_text">#EAD5BB</color>
 </resources>
